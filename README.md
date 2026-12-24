@@ -26,7 +26,7 @@ No AI, no chatbot builder, no 40 platforms you'll never touch. Just keyword in, 
 
 ---
 
-## ✨ What it does
+## ✨ What it will be doing
 
 ### Keyword automations
 
